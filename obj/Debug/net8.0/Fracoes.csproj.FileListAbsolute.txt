@@ -1,0 +1,14 @@
+C:\Users\W10\Fracoes\bin\Debug\net8.0\Fracoes.exe
+C:\Users\W10\Fracoes\bin\Debug\net8.0\Fracoes.deps.json
+C:\Users\W10\Fracoes\bin\Debug\net8.0\Fracoes.runtimeconfig.json
+C:\Users\W10\Fracoes\bin\Debug\net8.0\Fracoes.dll
+C:\Users\W10\Fracoes\bin\Debug\net8.0\Fracoes.pdb
+C:\Users\W10\Fracoes\obj\Debug\net8.0\Fracoes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\W10\Fracoes\obj\Debug\net8.0\Fracoes.AssemblyInfoInputs.cache
+C:\Users\W10\Fracoes\obj\Debug\net8.0\Fracoes.AssemblyInfo.cs
+C:\Users\W10\Fracoes\obj\Debug\net8.0\Fracoes.csproj.CoreCompileInputs.cache
+C:\Users\W10\Fracoes\obj\Debug\net8.0\Fracoes.dll
+C:\Users\W10\Fracoes\obj\Debug\net8.0\refint\Fracoes.dll
+C:\Users\W10\Fracoes\obj\Debug\net8.0\Fracoes.pdb
+C:\Users\W10\Fracoes\obj\Debug\net8.0\Fracoes.genruntimeconfig.cache
+C:\Users\W10\Fracoes\obj\Debug\net8.0\ref\Fracoes.dll
